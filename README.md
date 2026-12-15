@@ -6,7 +6,7 @@
 
 **Android apps · AI tools · Web platforms · Python scripts — all open source**
 
-[![Apps](https://img.shields.io/badge/Apps-115-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
+[![Apps](https://img.shields.io/badge/Apps-117-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
 [![Stars](https://img.shields.io/badge/Total_Stars-165-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chartmann1590)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-☕-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/charleshartmann)
 [![Google Play](https://img.shields.io/badge/Google_Play-Hartmann_Studios-01875f?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Hartmann+Studios)
@@ -75,7 +75,7 @@
 | [verselight-android](https://github.com/chartmann1590/verselight-android) | — · [Demo](https://verselight-daily-2026.web.app/) | Kotlin |  |
 | [warmword](https://github.com/chartmann1590/warmword) | WarmWord — an on-device AI mental health companion (Android, Compose, Gemma) | Kotlin |  |
 
-## 🌐 Web Applications (40)
+## 🌐 Web Applications (41)
 
 | App | Description | Language | Stars |
 |-----|-------------|----------|-------|
@@ -115,6 +115,7 @@
 | [symptom-diary-site](https://github.com/chartmann1590/symptom-diary-site) | Symptom Diary — website, privacy policy, terms and support · [Demo](https://chartmann1590.github.io/symptom-diary-site/) | HTML |  |
 | [trailsage-ai-android](https://github.com/chartmann1590/trailsage-ai-android) | Offline-first Android GPS audio tour guide with on-device AI · [Demo](https://chartmann1590.github.io/trailsage-ai-android/) | HTML |  |
 | [VirtualPhotobooth](https://github.com/chartmann1590/VirtualPhotobooth) | A simple Web Based Virtual Photobooth with email and sms sending features | HTML |  |
+| [voxel-smash-privacy](https://github.com/chartmann1590/voxel-smash-privacy) | Privacy policy for Voxel Smash! (Hartmann Studios) | HTML |  |
 | [warmword-site](https://github.com/chartmann1590/warmword-site) | WarmWord landing page and privacy policy | HTML |  |
 | [WeTime](https://github.com/chartmann1590/WeTime) | A shared calendar service geared towards couples | TypeScript |  |
 | [wild-lens-site](https://github.com/chartmann1590/wild-lens-site) | Wild Lens: Jungle Rescue, a photoreal jungle adventure for Android. Website, privacy policy and support. · [Demo](https://chartmann1590.github.io/wild-lens-site/) | HTML |  |
@@ -153,7 +154,7 @@
 | [Wedding-Outreach](https://github.com/chartmann1590/Wedding-Outreach) | A simple script to automate the process of reaching out to your wedding guests for their address using a CSV upload and Facebook Messenger | Python |  |
 | [YT-Bulk-Downloader](https://github.com/chartmann1590/YT-Bulk-Downloader) | Python based Bulk YT Video donwloader | Python |  |
 
-## 🎮 Games (10)
+## 🎮 Games (11)
 
 | App | Description | Language | Stars |
 |-----|-------------|----------|-------|
@@ -163,6 +164,7 @@
 | [arcane-dark](https://github.com/chartmann1590/arcane-dark) | Your AI Dungeon Master lives on your phone — solo offline & private, or with up to 5 friends. Coming soon to Google Play for Android. · [Demo](https://chartmann1590.github.io/arcane-dark/) | Dart |  |
 | [Business-Simulator](https://github.com/chartmann1590/Business-Simulator) | A fun Business Simulator game that uses ai to run a business | HTML |  |
 | [knightfall](https://github.com/chartmann1590/knightfall) | Beautiful chess for Android - play a grandmaster-strength AI with an on-device coach, battle friends online, climb the leaderboard · [Demo](https://chartmann1590.github.io/knightfall/) | Kotlin |  |
+| [medieval-chess-site](https://github.com/chartmann1590/medieval-chess-site) | — | HTML |  |
 | [pocket-kin](https://github.com/chartmann1590/pocket-kin) | Pocket Kin — a cozy storybook virtual-pet game for Android with a Wear OS companion, walking-powered game rewards, and a home-screen widget · [Demo](https://chartmann1590.github.io/pocket-kin/) | GDScript |  |
 | [rotline](https://github.com/chartmann1590/rotline) | Top-down zombie survival for Luma, made with Godot 4: real-time lights, 12 levels, Endless, keyboard, touch, remote or gamepad · [Demo](https://simplyluma.com) | GDScript |  |
 | [shards-of-eldoria](https://github.com/chartmann1590/shards-of-eldoria) | Shards of Eldoria - A fantasy turn-based RPG built with React Native + Expo | TypeScript |  |
@@ -201,6 +203,6 @@ If you find my projects useful, consider buying me a coffee!
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50">
 </a>
 
-*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-14*
+*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-15*
 
 </div>
