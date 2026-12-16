@@ -6,7 +6,7 @@
 
 **Android apps · AI tools · Web platforms · Python scripts — all open source**
 
-[![Apps](https://img.shields.io/badge/Apps-117-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
+[![Apps](https://img.shields.io/badge/Apps-118-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
 [![Stars](https://img.shields.io/badge/Total_Stars-165-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chartmann1590)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-☕-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/charleshartmann)
 [![Google Play](https://img.shields.io/badge/Google_Play-Hartmann_Studios-01875f?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Hartmann+Studios)
@@ -75,7 +75,7 @@
 | [verselight-android](https://github.com/chartmann1590/verselight-android) | — · [Demo](https://verselight-daily-2026.web.app/) | Kotlin |  |
 | [warmword](https://github.com/chartmann1590/warmword) | WarmWord — an on-device AI mental health companion (Android, Compose, Gemma) | Kotlin |  |
 
-## 🌐 Web Applications (41)
+## 🌐 Web Applications (42)
 
 | App | Description | Language | Stars |
 |-----|-------------|----------|-------|
@@ -98,6 +98,7 @@
 | [fieldkey-site](https://github.com/chartmann1590/fieldkey-site) | Website, privacy policy, terms and data deletion page for Fieldkey: Plant Rock Coin ID (Android). · [Demo](https://chartmann1590.github.io/fieldkey-site/) | HTML |  |
 | [gig-mileage-tracker-site](https://github.com/chartmann1590/gig-mileage-tracker-site) | Gig Mileage Tracker — website, privacy policy, terms and support · [Demo](https://chartmann1590.github.io/gig-mileage-tracker-site/) | HTML |  |
 | [gizmo-gunners-site](https://github.com/chartmann1590/gizmo-gunners-site) | Website for Gizmo Gunners: Toon Bot Shooter, an offline cartoon shooter for Android by Hartmann Studios · [Demo](https://chartmann1590.github.io/gizmo-gunners-site/) | HTML |  |
+| [inklog-site](https://github.com/chartmann1590/inklog-site) | InkLog — marketing site, privacy policy and terms | HTML |  |
 | [journal-ai](https://github.com/chartmann1590/journal-ai) | An online Journaling Platform that Leverages AI | JavaScript |  |
 | [kitchen-heritage](https://github.com/chartmann1590/kitchen-heritage) | 🍳 Voice-powered family recipe recorder - Preserve your family flavors, one recipe at a time | JavaScript |  |
 | [Local-News-AI](https://github.com/chartmann1590/Local-News-AI) | A simple local news and weather ai for home use. | HTML |  |
@@ -203,6 +204,6 @@ If you find my projects useful, consider buying me a coffee!
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50">
 </a>
 
-*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-15*
+*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-16*
 
 </div>

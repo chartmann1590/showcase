@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "profile": {
     "login": "chartmann1590",
     "name": "Charles Hartmann",
     "bio": "👋 Hi, I'm Charles! A versatile programmer specializing in Python, Flask, and automation. I enjoy crafting web applications, smart home integrations, and innova",
     "avatar_url": "https://avatars.githubusercontent.com/u/73352603?v=4",
     "html_url": "https://github.com/chartmann1590",
-    "public_repos": 149,
+    "public_repos": 150,
     "followers": 11
   },
   "stats": {
-    "total": 117,
+    "total": 118,
     "total_stars": 165,
     "by_category": {
       "android": 35,
-      "web": 41,
+      "web": 42,
       "ai": 2,
       "game": 11,
       "python": 21,
@@ -132,7 +132,7 @@
         "on-device-ai"
       ],
       "category": "android",
-      "pushed_at": "2026-12-09",
+      "pushed_at": "2026-12-16",
       "created_at": "2026-05-27"
     },
     {
@@ -334,7 +334,7 @@
         "kotlin"
       ],
       "category": "web",
-      "pushed_at": "2026-12-09",
+      "pushed_at": "2026-12-16",
       "created_at": "2026-06-02"
     },
     {
@@ -601,7 +601,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "created_at": "2026-04-15"
     },
     {
@@ -982,7 +982,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "created_at": "2026-04-18"
     },
     {
@@ -1108,6 +1108,19 @@
       "category": "iot",
       "pushed_at": "2026-12-15",
       "created_at": "2026-10-10"
+    },
+    {
+      "name": "inklog-site",
+      "description": "InkLog — marketing site, privacy policy and terms",
+      "url": "https://github.com/chartmann1590/inklog-site",
+      "homepage": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "category": "web",
+      "pushed_at": "2026-12-16",
+      "created_at": "2026-12-16"
     },
     {
       "name": "journal-ai",
@@ -1471,7 +1484,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "created_at": "2026-09-23"
     },
     {
@@ -1648,7 +1661,7 @@
         "portfolio"
       ],
       "category": "python",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "created_at": "2026-06-10"
     },
     {
