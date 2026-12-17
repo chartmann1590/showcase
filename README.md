@@ -6,7 +6,7 @@
 
 **Android apps · AI tools · Web platforms · Python scripts — all open source**
 
-[![Apps](https://img.shields.io/badge/Apps-118-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
+[![Apps](https://img.shields.io/badge/Apps-119-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
 [![Stars](https://img.shields.io/badge/Total_Stars-165-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chartmann1590)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-☕-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/charleshartmann)
 [![Google Play](https://img.shields.io/badge/Google_Play-Hartmann_Studios-01875f?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Hartmann+Studios)
@@ -181,12 +181,13 @@
 | [Photobooth](https://github.com/chartmann1590/Photobooth) | A simple web based photobooth designed for a raspberry pi 3b with cups and tts | HTML |  |
 | [retro-tv](https://github.com/chartmann1590/retro-tv) | Raspberry Pi cable-TV simulator for a personal media library · [Demo](https://chartmann1590.github.io/retro-tv/) | Python |  |
 
-## ⚙️ Other Projects (2)
+## ⚙️ Other Projects (3)
 
 | App | Description | Language | Stars |
 |-----|-------------|----------|-------|
 | [FantasyFootball](https://github.com/chartmann1590/FantasyFootball) | A self hosted Fantasy Football (NFL) League Platform |  |  |
 | [hartmann-studios-apps](https://github.com/chartmann1590/hartmann-studios-apps) | Hartmann Studios Android apps: signed direct-download APKs (binaries only). Download page: https://charleshartmann.com/apps/download/ |  |  |
+| [muse-gadget-updater-site](https://github.com/chartmann1590/muse-gadget-updater-site) | Public marketing site and privacy policy for the Muse Gadget Updater Android app. |  |  |
 
 ---
 
@@ -204,6 +205,6 @@ If you find my projects useful, consider buying me a coffee!
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50">
 </a>
 
-*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-16*
+*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-17*
 
 </div>
