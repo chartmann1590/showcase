@@ -6,8 +6,8 @@
 
 **Android apps · AI tools · Web platforms · Python scripts — all open source**
 
-[![Apps](https://img.shields.io/badge/Apps-120-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
-[![Stars](https://img.shields.io/badge/Total_Stars-165-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chartmann1590)
+[![Apps](https://img.shields.io/badge/Apps-121-4f6fff?style=for-the-badge&logo=github&logoColor=white)](https://chartmann1590.github.io/showcase)
+[![Stars](https://img.shields.io/badge/Total_Stars-166-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chartmann1590)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-☕-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/charleshartmann)
 [![Google Play](https://img.shields.io/badge/Google_Play-Hartmann_Studios-01875f?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Hartmann+Studios)
 
@@ -81,8 +81,8 @@
 |-----|-------------|----------|-------|
 | [VowVault](https://github.com/chartmann1590/VowVault) | A beautiful, modern wedding photo gallery and guestbook with SSO authentication, PWA support, and comprehensive admin tools. · [Demo](https://chartmann1590.github.io/VowVault/) | HTML | ⭐ 27 |
 | [bee-ai-web](https://github.com/chartmann1590/bee-ai-web) | A web interface for the Bee AI that uses your api key | HTML | ⭐ 20 |
+| [skypulse-android](https://github.com/chartmann1590/skypulse-android) | SkyPulse — native Android live aircraft tracker (Kotlin/Compose) using free open ADS-B data (ADSB.lol + OpenSky) and OpenFlights. No API key, no login. · [Demo](https://chartmann1590.github.io/skypulse-android/) | HTML | ⭐ 3 |
 | [Memory-AI-Project](https://github.com/chartmann1590/Memory-AI-Project) | An innovative solution combining local AI and recorded memories. | HTML | ⭐ 2 |
-| [skypulse-android](https://github.com/chartmann1590/skypulse-android) | SkyPulse — native Android live aircraft tracker (Kotlin/Compose) using free open ADS-B data (ADSB.lol + OpenSky) and OpenFlights. No API key, no login. · [Demo](https://chartmann1590.github.io/skypulse-android/) | HTML | ⭐ 2 |
 | [adhd-focus-companion-site](https://github.com/chartmann1590/adhd-focus-companion-site) | ADHD Focus Companion — website, privacy policy, terms and support · [Demo](https://chartmann1590.github.io/adhd-focus-companion-site/) | HTML |  |
 | [capital-rush-site](https://github.com/chartmann1590/capital-rush-site) | CAPITAL RUSH — the official site for the open-world game set in Albany, Troy, Schenectady and Saratoga. · [Demo](https://chartmann1590.github.io/capital-rush-site/) | HTML |  |
 | [carthing-apps](https://github.com/chartmann1590/carthing-apps) | DeskThing apps for the Spotify CarThing — gas prices, calendar, bus arrivals, traffic, and local news | TypeScript |  |
@@ -172,13 +172,14 @@
 | [shards-of-eldoria](https://github.com/chartmann1590/shards-of-eldoria) | Shards of Eldoria - A fantasy turn-based RPG built with React Native + Expo | TypeScript |  |
 | [SpaceShooter](https://github.com/chartmann1590/SpaceShooter) | A feature-rich space shooter game for Android with boss battles, power-ups, achievements, and multiple game modes. · [Demo](https://chartmann1590.github.io/SpaceShooter) | Java |  |
 
-## 🔧 IoT & Hardware (5)
+## 🔧 IoT & Hardware (6)
 
 | App | Description | Language | Stars |
 |-----|-------------|----------|-------|
 | [doorbell-cam](https://github.com/chartmann1590/doorbell-cam) | Know who's at your door — instantly, privately, with no monthly fees. Self-hosted smart doorbell with live view, person and face alerts, and a companion phone app. | Python |  |
 | [homelab-the-right-way](https://github.com/chartmann1590/homelab-the-right-way) | Homelab the Right Way — practical Proxmox, OPNsense, Home Assistant and backup guides. Blog + link tree. · [Demo](https://chartmann1590.github.io/homelab-the-right-way/) | HTML |  |
 | [LifeCaptureOS](https://github.com/chartmann1590/LifeCaptureOS) | A production-minded MVP wearable camera system built with ESP32-CAM, Android, and a self-hostable backend with AI analysis. | C |  |
+| [Nod-Gadget](https://github.com/chartmann1590/Nod-Gadget) | Voice gadget for Nod: ESP32-S3 firmware plus the in-server Nod gadget module and Devices page. | C |  |
 | [Photobooth](https://github.com/chartmann1590/Photobooth) | A simple web based photobooth designed for a raspberry pi 3b with cups and tts | HTML |  |
 | [retro-tv](https://github.com/chartmann1590/retro-tv) | Raspberry Pi cable-TV simulator for a personal media library · [Demo](https://chartmann1590.github.io/retro-tv/) | Python |  |
 
@@ -206,6 +207,6 @@ If you find my projects useful, consider buying me a coffee!
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50">
 </a>
 
-*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-23*
+*🤖 This README is auto-updated daily via [GitHub Actions](https://github.com/chartmann1590/showcase/actions) · Last updated: 2026-12-24*
 
 </div>

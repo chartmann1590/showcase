@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "profile": {
     "login": "chartmann1590",
     "name": "Charles Hartmann",
     "bio": "👋 Hi, I'm Charles! A versatile programmer specializing in Python, Flask, and automation. I enjoy crafting web applications, smart home integrations, and innova",
     "avatar_url": "https://avatars.githubusercontent.com/u/73352603?v=4",
     "html_url": "https://github.com/chartmann1590",
-    "public_repos": 152,
+    "public_repos": 153,
     "followers": 11
   },
   "stats": {
-    "total": 120,
-    "total_stars": 165,
+    "total": 121,
+    "total_stars": 166,
     "by_category": {
       "android": 35,
       "web": 43,
       "ai": 2,
       "game": 11,
       "python": 21,
-      "iot": 5,
+      "iot": 6,
       "other": 3
     }
   },
@@ -64,7 +64,7 @@
         "whisper"
       ],
       "category": "android",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-23",
       "created_at": "2026-04-10"
     },
     {
@@ -174,6 +174,26 @@
       "category": "android",
       "pushed_at": "2026-12-08",
       "created_at": "2026-07-19"
+    },
+    {
+      "name": "skypulse-android",
+      "description": "SkyPulse — native Android live aircraft tracker (Kotlin/Compose) using free open ADS-B data (ADSB.lol + OpenSky) and OpenFlights. No API key, no login.",
+      "url": "https://github.com/chartmann1590/skypulse-android",
+      "homepage": "https://chartmann1590.github.io/skypulse-android/",
+      "language": "HTML",
+      "stars": 3,
+      "forks": 0,
+      "topics": [
+        "adsb",
+        "aircraft-tracker",
+        "android",
+        "flight-tracker",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "category": "web",
+      "pushed_at": "2026-12-23",
+      "created_at": "2026-06-02"
     },
     {
       "name": "AI-Social",
@@ -314,28 +334,8 @@
         "privacy"
       ],
       "category": "android",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-03-23"
-    },
-    {
-      "name": "skypulse-android",
-      "description": "SkyPulse — native Android live aircraft tracker (Kotlin/Compose) using free open ADS-B data (ADSB.lol + OpenSky) and OpenFlights. No API key, no login.",
-      "url": "https://github.com/chartmann1590/skypulse-android",
-      "homepage": "https://chartmann1590.github.io/skypulse-android/",
-      "language": "HTML",
-      "stars": 2,
-      "forks": 0,
-      "topics": [
-        "adsb",
-        "aircraft-tracker",
-        "android",
-        "flight-tracker",
-        "jetpack-compose",
-        "kotlin"
-      ],
-      "category": "web",
-      "pushed_at": "2026-12-21",
-      "created_at": "2026-06-02"
     },
     {
       "name": "dosely",
@@ -601,7 +601,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-23",
       "created_at": "2026-04-15"
     },
     {
@@ -982,7 +982,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-23",
       "created_at": "2026-04-18"
     },
     {
@@ -1132,7 +1132,7 @@
       "forks": 0,
       "topics": [],
       "category": "web",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-23",
       "created_at": "2025-10-29"
     },
     {
@@ -1312,6 +1312,19 @@
       "category": "web",
       "pushed_at": "2026-11-30",
       "created_at": "2026-10-14"
+    },
+    {
+      "name": "Nod-Gadget",
+      "description": "Voice gadget for Nod: ESP32-S3 firmware plus the in-server Nod gadget module and Devices page.",
+      "url": "https://github.com/chartmann1590/Nod-Gadget",
+      "homepage": "",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "category": "iot",
+      "pushed_at": "2026-12-24",
+      "created_at": "2026-12-23"
     },
     {
       "name": "NutriCoach-AI",
@@ -1497,7 +1510,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-09-23"
     },
     {
@@ -1674,7 +1687,7 @@
         "portfolio"
       ],
       "category": "python",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-23",
       "created_at": "2026-06-10"
     },
     {
