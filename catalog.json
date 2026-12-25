@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "profile": {
     "login": "chartmann1590",
     "name": "Charles Hartmann",
     "bio": "👋 Hi, I'm Charles! A versatile programmer specializing in Python, Flask, and automation. I enjoy crafting web applications, smart home integrations, and innova",
     "avatar_url": "https://avatars.githubusercontent.com/u/73352603?v=4",
     "html_url": "https://github.com/chartmann1590",
-    "public_repos": 153,
+    "public_repos": 154,
     "followers": 11
   },
   "stats": {
-    "total": 121,
-    "total_stars": 166,
+    "total": 122,
+    "total_stars": 165,
     "by_category": {
       "android": 35,
       "web": 43,
       "ai": 2,
       "game": 11,
-      "python": 21,
+      "python": 22,
       "iot": 6,
       "other": 3
     }
@@ -31,7 +31,7 @@
       "url": "https://github.com/chartmann1590/Rokid-Maps",
       "homepage": "https://chartmann1590.github.io/Rokid-Maps/",
       "language": "Kotlin",
-      "stars": 46,
+      "stars": 45,
       "forks": 14,
       "topics": [
         "android",
@@ -536,7 +536,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-07-05"
     },
     {
@@ -601,7 +601,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-04-15"
     },
     {
@@ -673,7 +673,7 @@
         "public-transit"
       ],
       "category": "android",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-06-30"
     },
     {
@@ -899,7 +899,7 @@
         "self-hosted"
       ],
       "category": "web",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2025-11-30"
     },
     {
@@ -982,7 +982,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-04-18"
     },
     {
@@ -1106,7 +1106,7 @@
         "selfhosted"
       ],
       "category": "iot",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-10-10"
     },
     {
@@ -1132,7 +1132,7 @@
       "forks": 0,
       "topics": [],
       "category": "web",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "created_at": "2025-10-29"
     },
     {
@@ -1217,7 +1217,7 @@
       "forks": 0,
       "topics": [],
       "category": "web",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2025-09-17"
     },
     {
@@ -1315,16 +1315,29 @@
     },
     {
       "name": "Nod-Gadget",
-      "description": "Voice gadget for Nod: ESP32-S3 firmware plus the in-server Nod gadget module and Devices page.",
+      "description": "A pocket voice remote for your self-hosted Nod server: ESP32-S3 round AMOLED firmware, phone app and Nod add-on",
       "url": "https://github.com/chartmann1590/Nod-Gadget",
-      "homepage": "",
+      "homepage": "https://chartmann1590.github.io/Nod-Gadget/",
       "language": "C",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "ai-assistant",
+        "amoled",
+        "esp-idf",
+        "esp32-s3",
+        "flutter",
+        "lvgl",
+        "n8n",
+        "nod",
+        "push-to-talk",
+        "self-hosted",
+        "voice-assistant",
+        "waveshare"
+      ],
       "category": "iot",
-      "pushed_at": "2026-12-24",
-      "created_at": "2026-12-23"
+      "pushed_at": "2026-12-25",
+      "created_at": "2026-12-24"
     },
     {
       "name": "NutriCoach-AI",
@@ -1385,7 +1398,7 @@
         "self-hosted"
       ],
       "category": "web",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-08-31"
     },
     {
@@ -1497,7 +1510,7 @@
         "virtual-pet"
       ],
       "category": "game",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-09-15"
     },
     {
@@ -1510,7 +1523,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-09-23"
     },
     {
@@ -1687,8 +1700,21 @@
         "portfolio"
       ],
       "category": "python",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-06-10"
+    },
+    {
+      "name": "showhow",
+      "description": "Record a task once. Get a step-by-step guide, screenshots and a captioned video. Self-hosted, on-device AI.",
+      "url": "https://github.com/chartmann1590/showhow",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "category": "python",
+      "pushed_at": "2026-12-25",
+      "created_at": "2026-12-24"
     },
     {
       "name": "simmer",
@@ -1873,7 +1899,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-24",
       "created_at": "2026-08-19"
     },
     {
