@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "profile": {
     "login": "chartmann1590",
     "name": "Charles Hartmann",
@@ -11,7 +11,7 @@
   },
   "stats": {
     "total": 122,
-    "total_stars": 165,
+    "total_stars": 166,
     "by_category": {
       "android": 35,
       "web": 43,
@@ -31,7 +31,7 @@
       "url": "https://github.com/chartmann1590/Rokid-Maps",
       "homepage": "https://chartmann1590.github.io/Rokid-Maps/",
       "language": "Kotlin",
-      "stars": 45,
+      "stars": 46,
       "forks": 14,
       "topics": [
         "android",
@@ -172,7 +172,7 @@
         "stable-diffusion"
       ],
       "category": "android",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-07-19"
     },
     {
@@ -334,7 +334,7 @@
         "privacy"
       ],
       "category": "android",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-03-23"
     },
     {
@@ -601,7 +601,7 @@
       "forks": 0,
       "topics": [],
       "category": "python",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-04-15"
     },
     {
@@ -673,7 +673,7 @@
         "public-transit"
       ],
       "category": "android",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-06-30"
     },
     {
@@ -1106,7 +1106,7 @@
         "selfhosted"
       ],
       "category": "iot",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-10-10"
     },
     {
@@ -1336,7 +1336,7 @@
         "waveshare"
       ],
       "category": "iot",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "created_at": "2026-12-24"
     },
     {
@@ -1523,7 +1523,7 @@
       "forks": 0,
       "topics": [],
       "category": "android",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "created_at": "2026-09-23"
     },
     {
@@ -1700,20 +1700,31 @@
         "portfolio"
       ],
       "category": "python",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "created_at": "2026-06-10"
     },
     {
       "name": "showhow",
       "description": "Record a task once. Get a step-by-step guide, screenshots and a captioned video. Self-hosted, on-device AI.",
       "url": "https://github.com/chartmann1590/showhow",
-      "homepage": "",
+      "homepage": "https://chartmann1590.github.io/showhow/",
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "documentation",
+        "electron",
+        "fastapi",
+        "ollama",
+        "react",
+        "screen-recorder",
+        "self-hosted",
+        "sop",
+        "step-by-step",
+        "whisper"
+      ],
       "category": "python",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "created_at": "2026-12-24"
     },
     {
